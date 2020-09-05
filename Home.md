@@ -1,5 +1,3 @@
-Welcome to the fourd wiki!
-
 Table of Contents:
 * [Vision](https://joshuamoore.dev/fourd/doc/Vision) start here
 * [Building](https://joshuamoore.dev/fourd/doc/Building)
